@@ -1,0 +1,100 @@
+.container{
+    background-image: linear-gradient(-75deg, var(--cor-primaria-base), var(--cor-secundaria-base), var(--cor-secundaria-escura));
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cabecalho{
+    z-index: 2;
+    width: 100%;
+    height: 70px;
+    background-color: var(--cor-secundaria-base);
+    text-align: center;
+    position: fixed;
+    box-shadow: 4px 4px 10px var(--cor-primaria-clara);
+    display: flex;
+    justify-content: space-around;
+}
+
+.menu{
+    display: flex;
+}
+
+.menu a{
+    text-decoration: none;
+    color: var(--cor-primaria-clara);
+    margin: 15px;
+    font-size: var(--tamanho-base2);
+    margin-bottom: 20px;
+}
+
+.menu a:hover{
+    color: var(--cor-primaria-escura);
+}
+
+.link{
+    right: 0;
+    width: 150px;
+    height: 40px;
+    font-weight: 800;
+    background-image: linear-gradient(45deg, var(--cor-secundaria-clara),var(--cor-secundaria-escura),var(--cor-secundaria-base));
+    color: var(--cor-primaria-escura);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    align-content: center;
+    text-align: center;
+    font-family: var(--fonte-base);
+    font-family: var(--tamanho-base1);
+    border: none;
+    position: fixed;
+    bottom: 0;
+    margin-bottom: 100px;
+    margin-right: 20px;
+}
+
+.titulo{
+    margin-top: 15px;
+    color: var(--cor-primaria-escura);
+    font-size: var(--tamanho-base2);
+    margin-bottom: 20px;
+}
+
+.botoes{
+    display: flex;
+    flex-direction: row;
+}
+
+.footer{
+    background: var(--cor-secundaria-base);
+    color: var(--cor-primaria-escura);
+    padding: 1.2rem 2rem;
+    margin-top: auto;
+    width: 100%;
+}
+
+.footercontainer{
+    max-width: 1200px;
+    margin: 0 auto;
+    right: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footercontainer .icone{
+    display: flex;
+    width: 100px;
+    justify-content: space-between;
+}
+
+.footercontainer .texto{
+    color: var(--cor-primaria-escura);
+    font-weight: 600;
+    font-size: var(--tamanho-rodape);
+}

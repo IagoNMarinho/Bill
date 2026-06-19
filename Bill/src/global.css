@@ -1,0 +1,42 @@
+:root{
+    --cor-primaria-clara: #F2DA63;
+    --cor-primaria-base:#4A1D1A;
+    --cor-primaria-escura:#A61C1C;
+
+    --cor-secundaria-clara:#C11219;
+    --cor-secundaria-base:#0C0F0E;
+    --cor-secundaria-escura:#472421;
+
+    --cor-terciaria-base:#bbb9b1;
+
+    --fonte-base: "Amaranth", sans-serif;;
+    /*--fonte-logo: "Limelight", sans-serif;*/
+    --fonte-logo: "Jolly Lodger", system-ui;
+
+    --tamanho-base1: 1.3rem;
+    --tamanho-base2: 1.5rem;
+
+    --tamanho-titulo: 2rem;
+    --tamanho-titulo2: 3rem;
+    --tamanho-logo: 5rem;
+
+    --tamanho-rodape: 1rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+h1{
+  font-family: var(--font-logo);
+}
+
+body,input,textarea,button{
+    font-family: var(--fonte-base);
+}

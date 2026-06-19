@@ -1,0 +1,101 @@
+.conteiner{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(-75deg, var(--cor-primaria-base), var(--cor-secundaria-base), var(--cor-secundaria-escura));
+}
+
+.colunaImagem{
+    margin-right: 20px;
+}
+
+.imagem{
+    width: 800px;
+    height: auto;
+}
+
+img{
+    filter: drop-shadow(6px 4px 10px var(--cor-primaria-clara));
+}
+
+.espaco{
+    width: 420px;
+    background: var(--cor-primaria-base);
+    border: none;
+    backdrop-filter: blur(30px);
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+    color: var(--cor-primaria-clara);
+    border-radius: 10px;
+    padding: 30px 40px;
+    margin-left: 20px;
+}
+
+.espaco h1{
+    font-family: var(--fonte-logo);
+    font-size: var(--tamanho-logo);
+    text-align: center;
+}
+
+.espaco .inputbox{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.inputbox input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    outline: none;
+    border: 2px solid var(--cor-primaria-clara);
+    border-radius: 40px;
+    font-size: var(--tamanho-base1);
+    padding: 20px 45px 20px 20px;
+    color: var(--cor-primaria-clara);
+}
+
+.inputbox .icone{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: var(--tamanho-base2);
+}
+
+.espaco button{
+    width: 100%;
+    height: 45px;
+    background-color: var(--cor-terciaria-base);
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px var(--cor-primaria-escura);
+    cursor: pointer;
+    font-size: var(--tamanho-base2);
+    color: var(--cor-secundaria-escura);
+    font-weight: 700;
+}
+
+
+.link{
+    width: 150px;
+    height: 40px;
+    font-family: var(--fonte-base);
+    font-family: var(--tamanho-base1);
+    color: var(--cor-primaria-escura);
+    font-weight: 800;
+    background-image: linear-gradient(45deg, var(--cor-secundaria-clara),var(--cor-secundaria-escura),var(--cor-secundaria-base));
+    border: none;
+    border-radius: 5px;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    align-content: center;
+    text-align: center;
+}

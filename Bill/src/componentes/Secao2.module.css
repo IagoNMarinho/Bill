@@ -1,0 +1,83 @@
+.content{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 100px;
+    padding: 3rem;
+    margin-bottom: 100px;
+}
+
+.produtos{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.livroIMG{
+    background-image: linear-gradient(175deg, var(--cor-primaria-escura), var(--cor-secundaria-base));
+    margin: 1rem;
+    max-width: 620px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    border-radius: 20px;
+}
+
+.livroIMG img{
+    width: 340px;
+    filter: blur(3px);
+    margin-top: -80px;
+}
+
+.livroIMG img:hover{
+    transform: scale(1.2);
+    filter: brightness(0.8);
+    transition: 0.5s;
+    filter: drop-shadow(6px 4px 10px var(--cor-primaria-clara));
+}
+
+.livroIMG .tituloLivro{
+    font-size: var(--tamanho-titulo2);
+    color: var(--cor-primaria-clara);
+    font-family: var(--fonte-logo);
+}
+
+.detalhes{
+    color: var(--cor-primaria-clara);
+    font-family: var(--fonte-base);
+    text-align: justify;
+    font-size: var(--tamanho-base1);
+}
+
+.aviso{
+    color: var(--cor-primaria-escura);
+}
+
+.compre{
+    margin-top: 20px;
+    background: var(--cor-primaria-clara);
+    width: 140px;
+    height: 45px;
+    border-radius: 20px;
+}
+
+.compre a{
+    text-decoration: none;
+    color: var(--cor-primaria-escura);
+    font-family: var(--fonte-logo);
+    font-size: var(--tamanho-base1);
+}
+
+.compre:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+    background: var(--cor-primaria-escura);
+}
+
+.compre a:hover{
+    transition: 0.5s;
+    color: var(--cor-primaria-clara);
+}

@@ -1,0 +1,37 @@
+.conteiner{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-primaria-clara);
+    height: 320px;
+    width: 380px;
+    border: none;
+    position: fixed;
+    color: var(--cor-secundaria-base);
+}
+
+.titulo{
+    background-color: var(--cor-primaria-base);
+    color: var(--cor-primaria-clara);
+    font-size: 1rem;
+    text-align: center;
+    justify-content: center;
+    height: 30px;
+}
+
+.conteinerMensagem{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.botao{
+    background-color: var(--cor-primaria-base);
+    color: var(--cor-primaria-clara);
+    width: 120px;
+    height: 20px;
+    align-self: flex-end;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}

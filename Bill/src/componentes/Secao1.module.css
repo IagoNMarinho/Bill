@@ -1,0 +1,94 @@
+.content{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem;
+}
+
+.text{
+    flex: 1;
+    max-width: 50%;
+}
+
+.text h1 {
+    font-size: var(--tamanho-titulo);
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.text .titulo1 {
+    background: var(--cor-secundaria-clara);
+    color: var(--cor-secundaria-base);
+    padding: 0.2rem 0.5rem;
+}
+
+.text .titulo2 {
+    background: var(--cor-primaria-clara);
+    color: var(--cor-secundaria-base);
+    padding: 0.2rem 0.5rem;
+}
+
+.text p {
+    margin: 1.5rem 0;
+    color: var(--cor-primaria-clara);
+}
+
+.botoes {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+.livros{
+    padding: 0.8rem 1.2rem;
+    border: 2px solid var(--cor-primaria-escura);
+    background: var(--cor-primaria-clara);
+    color: var(--cor-primaria-escura);
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.livros:hover{
+    background: var(--cor-primaria-escura);
+    color: var(--cor-primaria-clara);
+}
+
+.desconto{
+    font-weight: bold;
+    color: var(--cor-primaria-escura);
+}
+
+.imagem{
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.img{
+    background: var(--cor-secundaria-clara);
+    width: 500px;
+    padding: 2px;
+    border-radius: 6px;
+    box-shadow: 6px 6px 0 var(--cor-secundaria-escura);
+}
+
+.img img{
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+.detalhe{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background: var(--cor-primaria-clara);
+    color: var(--cor-secundaria-clara);
+    padding: 2.5rem;
+    font-weight: bold;
+    clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 25% 100%, 0% 50%);
+    transform: rotate(-10deg);
+}
